@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/jquery"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery.terminal/js/jquery.terminal.min.js"></script>
+      
+      <link href="https://cdn.jsdelivr.net/npm/jquery.terminal/css/jquery.terminal.min.css" rel="stylesheet"/>
+      <link href="/jquery.terminal.css" rel="stylesheet"/>
+   </head>
+        <body>
+   <script>
+      $('body').terminal({
+          run: function(what) {
+              if(what === 'exit') {
+                  window.location.href = './index.html';
+              } else {
+                  this.echo('now starting: ' + what + '. please standby..');
+              } 
+              
+          },
+          exitCommand: function() {
+              this.exec('run exit');
+          
+        
+            },
+            help: function(){
+                      this.echo (
+                          ' run [property] | ' + '[run] exit | ' + 'help | ' + 'clear | ' + 'toxikmusic | ' + 'source | ' + 'mpc | ' + '(all commands must be lowercase)'
+                      );
+                  },
+
+          mpc: function(){
+                    this.exec (
+                        window.location.replace('/MPC.html')
+                    );
+                },
+
+          
+                  toxikmusic: function() {
+                      this.echo('linktree: ' + 'https://www.linktr.ee/toxikmusic' + ' beats for sale: ' + 'https://www.beatstars.com/toxikmusic' + ' instagram: ' + ' @toxikmusic');
+                  },
+                  source: function() {
+                      this.echo( 'git repo: ' + 'https://github.com/jcubic/jquery.terminal.git');
+                  }
+              }, {
+                  greetings: 'access granted: root access: (type help for commands) '
+              });
+            </script>
+  </body>
+</html>

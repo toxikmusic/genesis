@@ -1,0 +1,40 @@
+html, body, head {
+  position: absolute;
+  background-color: #000000;
+  }
+
+.content {
+  position: fixed;
+  bottom: 0;
+  background: rgba(0, 0, 0, 1);
+  color: white;
+  width: 99%;
+  text-align: center;
+  font-size: 25px;
+  float: center;
+  text-decoration: underline;
+  
+}
+video {
+  align-content: center;
+  position: fixed;
+  right: 130px;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  max-width: 170%; 
+  max-height: 200%;
+  float: left;
+  }
+a:visited {
+color: white;
+  text-decoration: no-underline;
+}
+a:link {
+color: red;
+text-decoration: no-underline;
+}
+a:hover {
+color: white;
+  text-decoration: underline;
+}
